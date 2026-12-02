@@ -1,0 +1,64 @@
+[versions]
+agp = "8.8.0"
+kotlin = "2.0.0"
+coreKtx = "1.15.0"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+lifecycleRuntimeKtx = "2.6.1"
+activityCompose = "1.10.0"
+composeBom = "2024.04.01"
+nav-compose = "2.8.9"
+coil_compose = "2.2.2"
+gsonConv     = "2.9.0"     # Retrofit Gson 转换器
+coroutines   = "1.9.0"     # Kotlin 协程
+okhttp      = "4.12.0"
+datastore = "1.1.1"
+zaiSdk = "0.0.3"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "nav-compose" }
+material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+coil-compose = { module = "io.coil-kt:coil-compose", version.ref = "coil_compose" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version = "2.9.0" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version = "4.12.0" }
+# --- Retrofit 转换器（二选一，加哪个用哪个） ---
+retrofit-converter-gson  = { group = "com.squareup.retrofit2", name = "converter-gson",  version.ref = "gsonConv" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+
+# --- OkHttp 日志拦截器 ---
+okhttp-logging = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+
+# --- 协程 Android 支持 ---
+coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+
+# Compose Foundation（Row/Column/clickable/...）
+androidx-foundation = { group = "androidx.compose.foundation", name = "foundation" }
+
+# Compose 文本输入支持（KeyboardOptions/KeyboardType 等）
+androidx-ui-text = { group = "androidx.compose.ui", name = "ui-text" }
+
+zai-sdk = { group = "ai.z.openapi", name = "zai-sdk", version.ref = "zaiSdk" }
+
+coil-gif     = { module = "io.coil-kt:coil-gif",     version.ref = "coil_compose" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
