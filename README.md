@@ -14,8 +14,6 @@ Android App 用于制定训练计划、查看实时反馈和回顾训练记录�
 
 ## 整体架构
 
-下图依据比赛演示 H12 第 7 页的设备通信架构绘制，连接和数据流按仓库源码标注。第 8 页介绍了比赛中的 LightGBM 评分流程。
-
 ```mermaid
 flowchart LR
     App["Android App"]
